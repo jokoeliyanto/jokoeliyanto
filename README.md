@@ -56,3 +56,9 @@ DQLAB: Data Analyst Python Track            |  DICODING: ML Untuk Pemula | DATAC
 11. AFFINE-HILL-LU Cipher With MATLAB Implementation
 
 
+### My Badges & Digital Profile
+
+1. [My Google Developer](https://me.developers.google.com/u/JokoEliyanto)
+2. [My Google Skills](https://www.skills.google/public_profiles/ede784f7-725a-450d-9797-23608d783d7f)
+3. [My Credly Badges](https://www.credly.com/users/joko-eliyanto.ff97304e/badges/credly)
+4. [My Personal Web Pages](https://jokoeliyanto.github.io/)
