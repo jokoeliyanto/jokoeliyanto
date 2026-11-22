@@ -18,11 +18,11 @@ Results-driven Data Scientist with 5+ years of experience across industry applic
 
 Ruang Guru: DBA Bootcamp           | UAD: Summer Course on ML 2022 | UAD: Summer Course on ML 2021
 :-------------------------:|:-------------------------:|:------------------------------:
-![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/Sertifikat%20Instruktur%20DBA%20JOKO%20ELIYANTO.png) |![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/Joko%20Eliyanto%2C%20S.Si.%2C%20M.Pd.%20(1)_Page1.png)  |![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/Joko%20Eliyanto%2C%20S.Si.%2C%20M.Pd%20SC1_Page1.png)
+![](Sertifikat%20Instruktur%20DBA%20JOKO%20ELIYANTO.png) |![](Joko%20Eliyanto%2C%20S.Si.%2C%20M.Pd.%20(1)_Page1.png)  |![](Joko%20Eliyanto%2C%20S.Si.%2C%20M.Pd%20SC1_Page1.png)
 
 UB : NSC 2022            |  My Skill: Data Science Bootcamp | UAD: MOS 2022
 :-------------------------:|:-------------------------:|:------------------------------:
-![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/PEMATERI%20WORKSHOP_Joko%20Eliyanto%2C%20S.Si.%2C%20M.Pd.png) |![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/06036-%20Mentor%20%20-%20Data%20Science%20E-Certificate.png)  |![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/Joko%20Eliyanto%2C%20M.Pd_.png)
+![](PEMATERI%20WORKSHOP_Joko%20Eliyanto%2C%20S.Si.%2C%20M.Pd.png) |![](06036-%20Mentor%20%20-%20Data%20Science%20E-Certificate.png)  |![](Joko%20Eliyanto%2C%20M.Pd_.png)
 
 
 
@@ -30,15 +30,15 @@ UB : NSC 2022            |  My Skill: Data Science Bootcamp | UAD: MOS 2022
 
 DATACAMP: Data Analyst in SQL            |  TensorFlow Developer Certificate | DeepLearning.AI: TensorFlow Developer
 :-------------------------:|:-------------------------:|:------------------------------:
-![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/Data%20Analyst%20SQL%20Path%20Datacamp.png) |![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/qiwiwcyb.png)  |![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/Coursera%20E32DMWHAY3PL.png)
+![](Data%20Analyst%20SQL%20Path%20Datacamp.png) |![](qiwiwcyb.png)  |![](Coursera%20E32DMWHAY3PL.png)
 
 Google: BANGKIT            |  FGA: Big Data Analytics | OA: Python Training
 :-------------------------:|:-------------------------:|:------------------------------:
-![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/BANGKIT.png) |![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/FGA1_Page1.png)  |![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/Python%20Training_Page1.png)
+![](BANGKIT.png) |![](FGA1_Page1.png)  |![](Python%20Training_Page1.png)
 
 DQLAB: Data Analyst Python Track            |  DICODING: ML Untuk Pemula | DATACAMP: SQL Fundamental
 :-------------------------:|:-------------------------:|:------------------------------:
-![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/certificate-DQLABDATRCIPAIMU.png) |![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/sertifikat_course_184_684733_150920132916.png)  |![](https://raw.githubusercontent.com/jokoeliyanto/jokoeliyanto/main/SQL%20Fundamental.png)
+![](certificate-DQLABDATRCIPAIMU.png) |![](sertifikat_course_184_684733_150920132916.png)  |![](SQL%20Fundamental.png)
 
 
 ### Academic Paper
