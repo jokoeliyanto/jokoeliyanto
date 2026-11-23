@@ -18,13 +18,13 @@ Results-driven Data Scientist with 5+ years of experience across industry applic
 
 ---
 
-BNSP: Associate Data Scientist | IBM: Data Science | TensorFlow Developer Certificate
+Datacamp: Data Scientist | IBM: Data Science | TensorFlow Developer Certificate
 :-------------------------:|:-------------------------:|:-------------------------:
-![](profesional_certification/bnsp_associate_data_scientist.jpg) | ![](profesional_certification/ibm_data_science.jpg) | ![](profesional_certification/tensorflow_ternsorflow_developer.png)
+![](profesional_certification/datacamp_data_scientist.png) | ![](profesional_certification/ibm_data_science.jpg) | ![](profesional_certification/tensorflow_ternsorflow_developer.png)
 
-DeepLearning.AI: TensorFlow Developer | &nbsp; | &nbsp;
+DeepLearning.AI: TensorFlow Developer | BNSP: Associate Data Scientist | &nbsp;
 :-------------------------:|:-------------------------:|:-------------------------:
-![](profesional_certification/deeplearningai_tensorflow_developer.png) | &nbsp; | &nbsp;
+![](profesional_certification/deeplearningai_tensorflow_developer.png) | ![](profesional_certification/bnsp_associate_data_scientist.jpg) | ![](assets/blank_2480x3509.png)
 
 ---
 
@@ -32,17 +32,13 @@ DeepLearning.AI: TensorFlow Developer | &nbsp; | &nbsp;
 
 ---
 
-Datacamp: Data Scientist | Datacamp: Associate Data Scientist | Datacamp: Associate Data Analyst
+Datacamp: Associate Data Scientist | Datacamp: Associate Data Analyst | Datacamp: Associate Data Engineer
 :-------------------------:|:-------------------------:|:-------------------------:
-![](profesional_certification/datacamp_data_scientist.png) | ![](profesional_certification/datacamp/datacamp_associate_data_scientist.png) | ![](profesional_certification/datacamp/datacamp_associate_data_analyst.png)
+![](profesional_certification/datacamp/datacamp_associate_data_scientist.png) | ![](profesional_certification/datacamp/datacamp_associate_data_analyst.png) | ![](profesional_certification/datacamp/datacamp_associate_data_engineer.png)
 
-Datacamp: Associate Data Engineer | Datacamp: AI Engineer for Data Scientists Associate | Datacamp: AI Engineer for Developers Associate
+Datacamp: AI Engineer for Data Scientists Associate | Datacamp: AI Engineer for Developers Associate | Datacamp: Python Developer Associate
 :-------------------------:|:-------------------------:|:-------------------------:
-![](profesional_certification/datacamp/datacamp_associate_data_engineer.png) | ![](profesional_certification/datacamp/datacamp_ai_engineer_for_data_scientist_associate.png) | ![](profesional_certification/datacamp/datacamp_ai_engineer_for_developers_associate.png)
-
-Datacamp: Python Developer Associate | &nbsp; | &nbsp;
-:-------------------------:|:-------------------------:|:-------------------------:
-![](profesional_certification/datacamp/datacamp_python_developer_associate.png) | &nbsp; | &nbsp;
+![](profesional_certification/datacamp/datacamp_ai_engineer_for_data_scientist_associate.png) | ![](profesional_certification/datacamp/datacamp_ai_engineer_for_developers_associate.png) | ![](profesional_certification/datacamp/datacamp_python_developer_associate.png)
 
 ---
 
@@ -56,7 +52,7 @@ UB: NSC 2022 | UAD: Summer Course on ML 2022 | UAD: Summer Course on ML 2021
 
 FAST UAD: MOS 2022 | PyJogja: Lightning Talk | &nbsp;
 :-------------------------:|:-------------------------:|:-------------------------:
-![](speaker/fastuad_mos_2022.png) | ![](speaker/pyjo_lightning_talk.png) | &nbsp;
+![](speaker/fastuad_mos_2022.png) | ![](speaker/pyjo_lightning_talk.png) | ![](assets/blank_1117x792.png)
 
 ---
 
@@ -100,7 +96,7 @@ Belajar Fundamental Pemrosesan Data | Belajar Penerapan Data Science | Belajar P
 
 AI Praktis untuk Produktivitas | &nbsp; | &nbsp;
 :-------------------------:|:-------------------------:|:-------------------------:
-![](data_course/dicoding/sertifikat_course_862_684733_210625231031.png) | &nbsp; | &nbsp;
+![](data_course/dicoding/sertifikat_course_862_684733_210625231031.png) | ![](assets/blank_1684x1191.png) | ![](assets/blank_1684x1191.png)
 
 ---
 
@@ -120,7 +116,7 @@ Datacamp: Data Analyst Associate in SQL | Datacamp: SQL Fundamentals | Datacamp:
 
 DQLab: Data Analyst with Python Track | &nbsp; | &nbsp;
 :-------------------------:|:-------------------------:|:-------------------------:
-![](data_course/dqlab/dqlab_data_analyst_python_track.png) | &nbsp; | &nbsp;
+![](data_course/dqlab/dqlab_data_analyst_python_track.png) | ![](assets/blank_1403x992.png) | ![](assets/blank_1403x992.png)
 
 ---
 
