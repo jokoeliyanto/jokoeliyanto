@@ -19,6 +19,8 @@ Results-driven Data Scientist with 5+ years of experience across industry applic
 ---
 
 <table>
+<tr><th width="33%">AWS Certified AI Practitioner</th><th width="33%">AWS Certified Cloud Practitioner</th><th width="33%">Microsoft Certified Educator</th></tr>
+<tr><td width="33%" align="center"><a href="profesional_certification/aws_ai_practitioner.png"><img src="assets/thumbnails/profesional_certification__aws_ai_practitioner.jpg" width="100%"></a></td><td width="33%" align="center"><a href="profesional_certification/aws_cloud_practitioner.png"><img src="assets/thumbnails/profesional_certification__aws_cloud_practitioner.jpg" width="100%"></a></td><td width="33%" align="center"><a href="profesional_certification/microsoft_certified_educator.png"><img src="assets/thumbnails/profesional_certification__microsoft_certified_educator.jpg" width="100%"></a></td></tr>
 <tr><th width="33%">Datacamp: Data Scientist</th><th width="33%">IBM: Data Science</th><th width="33%">TensorFlow Developer Certificate</th></tr>
 <tr><td width="33%" align="center"><a href="profesional_certification/datacamp_data_scientist.png"><img src="assets/thumbnails/profesional_certification__datacamp_data_scientist.jpg" width="100%"></a></td><td width="33%" align="center"><a href="profesional_certification/ibm_data_science.jpg"><img src="assets/thumbnails/profesional_certification__ibm_data_science.jpg" width="100%"></a></td><td width="33%" align="center"><a href="profesional_certification/tensorflow_ternsorflow_developer.png"><img src="assets/thumbnails/profesional_certification__tensorflow_ternsorflow_developer.jpg" width="100%"></a></td></tr>
 <tr><th width="33%">DeepLearning.AI: TensorFlow Developer</th><th width="33%">BNSP: Associate Data Scientist</th><th width="33%"></th></tr>
